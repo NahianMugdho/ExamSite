@@ -1,3 +1,1 @@
-start IP webcam 
-STart imageServer.py
-start npm run dev in client
+VITE_API_URL=http://localhost:5000
